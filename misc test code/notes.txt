@@ -1,0 +1,2 @@
+I'm using CircuitPython 10.3.1
+there is no gamepad.py in adafruit-circuitpython-bundle-10.x-mpy-20261003.zip
